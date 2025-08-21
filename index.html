@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Design Portfolio</title>
+    <meta name="description" content="Portfolio gallery for interior design projects." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <div class="brand">
+                <div class="logo" aria-hidden="true">DW</div>
+                <div class="brand-text">
+                    <h1 class="title">Design Works</h1>
+                    <p class="subtitle">Interior Design Portfolio</p>
+                </div>
+            </div>
+            <button id="menuToggle" class="menu-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="siteNav">☰</button>
+            <nav id="siteNav" class="nav">
+                <a href="#profile" class="nav-link">Profile</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#education" class="nav-link">Education</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="profile" class="profile-section">
+            <div class="container">
+                <div class="profile-card">
+                    <img class="profile-avatar" src="my%20picture/profile-photo.jpeg" alt="Portrait of Sourav Swain" onclick="openProfileZoom()" />
+                    <div class="profile-info">
+                        <h2 class="profile-name">SOURAV SWAIN</h2>
+                        <p class="profile-meta">Bhubaneswar, Odisha</p>
+                        <div class="profile-contacts">
+                            <a class="contact-link" href="tel:+916372520177">+91 6372520177</a>
+                            <span class="sep">•</span>
+                            <a class="contact-link" href="mailto:linkwithsourav25@gmail.com">linkwithsourav25@gmail.com</a>
+                        </div>
+                        <p class="profile-summary">
+                            Civil engineering graduate blending structural understanding with a passion for spatial design. I focus on functional, elegant residential interiors and exteriors—translating constraints into clear layouts, accurate quantities, and refined material choices. Experienced in 2D/3D planning and visualization (AutoCAD, SketchUp, Enscape, D5) to deliver practical, buildable, and visually compelling results.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="hero">
+            <div class="container">
+                <h2 class="hero-title">Projects</h2>
+                <p class="hero-text">Residential and hospitality visualizations, curated by category.</p>
+            </div>
+        </section>
+
+        <section id="projects" class="gallery-section">
+            <div class="container">
+                <h3>Residential — Project 1</h3>
+                <div id="residentialFilters" class="controls" role="toolbar" aria-label="Residential filters"></div>
+                <div id="residentialGallery" class="gallery" aria-live="polite"></div>
+            </div>
+        </section>
+
+        <section id="projects-residential-2" class="gallery-section">
+            <div class="container">
+                <h3>Residential — Project 2</h3>
+                <h4 class="subheading">3D Layout</h4>
+                <div id="residential2LayoutGallery" class="gallery" aria-live="polite"></div>
+                <h4 class="subheading" style="margin-top:18px;">3D Renders</h4>
+                <div id="residential2RendersGallery" class="gallery" aria-live="polite"></div>
+            </div>
+        </section>
+
+        <section id="projects-residential-3" class="gallery-section">
+            <div class="container">
+                <h3>Residential — Project 3 (Kitchen)</h3>
+                <div id="residential3Filters" class="controls" role="toolbar" aria-label="Residential Project 3 filters"></div>
+                <div id="residential3Gallery" class="gallery" aria-live="polite"></div>
+            </div>
+        </section>
+
+        <section id="projects-restaurant" class="gallery-section">
+            <div class="container">
+                <h3>Restaurant &amp; Cafe — Project 1</h3>
+                <div id="restaurantFilters" class="controls" role="toolbar" aria-label="Restaurant &amp; Cafe filters"></div>
+                <div id="restaurantGallery" class="gallery" aria-live="polite"></div>
+            </div>
+        </section>
+
+        <section id="projects-facade" class="gallery-section">
+            <div class="container">
+                <h3>Facade Design — Project 1</h3>
+                <div id="facadeFilters" class="controls" role="toolbar" aria-label="Facade filters"></div>
+                <div id="facadeGallery" class="gallery" aria-live="polite"></div>
+            </div>
+        </section>
+
+        <section id="about" class="about-section">
+            <div class="container">
+                <h3>About</h3>
+                <p>
+                    This portfolio highlights select works across residential spaces. The focus is on
+                    warm palettes, functional layouts, and refined detailing.
+                </p>
+            </div>
+        </section>
+
+        <section id="education" class="education-section">
+            <div class="container">
+                <h3>Education</h3>
+                <div class="edu-item">
+                    <div class="edu-header">
+                        <strong>Centurion University of Technology and Management, Bhubaneswar, Odisha</strong>
+                        <span class="edu-year">2024</span>
+                    </div>
+                    <div class="edu-degree">Bachelor of Technology in Civil Engineering</div>
+                    <div class="edu-grade">CGPA: 7.63</div>
+                </div>
+                <div class="edu-item">
+                    <div class="edu-header">
+                        <strong>Nilachal Polytechnic, Bhubaneswar, Odisha</strong>
+                        <span class="edu-year">2021</span>
+                    </div>
+                    <div class="edu-degree">Diploma in Civil Engineering</div>
+                    <div class="edu-grade">CGPA: 8.2</div>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="skills-section">
+            <div class="container">
+                <h3>Civil Engineering Skills &amp; Software</h3>
+                <div class="skills-chips">
+                    <span class="chip">Quantity Estimation</span>
+                    <span class="chip">Structural Analysis</span>
+                    <span class="chip">Construction Materials</span>
+                    <span class="chip">Ariel survey</span>
+                    <span class="chip">Designing 2D &amp; 3D Interiors</span>
+                    <span class="chip">Designing 2D &amp; 3D Exteriors</span>
+                    <span class="chip">Plans</span>
+                    <span class="chip">AutoCAD</span>
+                    <span class="chip">SketchUp</span>
+                    <span class="chip">Enscape</span>
+                    <span class="chip">D5 Render</span>
+                    <span class="chip">MS Office Suite</span>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact-section">
+            <div class="container">
+                <h3>Contact</h3>
+                <p>
+                    <a href="tel:+916372520177">+91 6372520177</a> •
+                    <a href="mailto:linkwithsourav25@gmail.com">linkwithsourav25@gmail.com</a>
+                </p>
+            </div>
+        </section>
+    </main>
+
+    <div id="lightbox" class="lightbox" aria-hidden="true" aria-label="Image viewer" role="dialog">
+        <button id="lightboxClose" class="lightbox-close" aria-label="Close viewer">×</button>
+        <button id="lightboxPrev" class="lightbox-prev" aria-label="Previous image">❮</button>
+        <figure class="lightbox-figure">
+            <img id="lightboxImage" alt="" />
+            <figcaption id="lightboxCaption"></figcaption>
+        </figure>
+        <button id="lightboxNext" class="lightbox-next" aria-label="Next image">❯</button>
+    </div>
+
+    <footer class="site-footer">
+        <div class="container">
+            <span>© <span id="year"></span> Design Works</span>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+</body>
+<!--
+Notes:
+- Images are sourced from projects/residential/project 1/
+- Use any static server or open index.html directly to view.
+-->
+</html>
+
+
